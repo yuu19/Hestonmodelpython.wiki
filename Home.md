@@ -1,2 +1,2 @@
-### the heston model and its extensions in matlab and c# pdf　のPythonによる実装
+### the heston model and its extensions in matlab and c# 　のPythonによる実装
 
